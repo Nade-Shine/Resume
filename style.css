@@ -18,7 +18,7 @@ a { color: inherit; }
 .brand { font: 800 29px/1 "Manrope", sans-serif; text-decoration: none; letter-spacing: -2px; }
 .brand span { color: var(--violet); }
 .topnav { display: flex; gap: 30px; }
-.topnav a, .top-contact { text-decoration: none; font-size: 13px; font-weight: 600; color: #5f5a57; transition: color .2s ease; }
+.topnav a, .top-contact { text-decoration: none; font-size: 16px; font-weight: 600; color: #5f5a57; transition: color .2s ease; }
 .topnav a:hover, .top-contact:hover, .footer a:hover { color: var(--violet-dark); }
 .top-contact { padding: 10px 15px; border: 1px solid #d8c9e5; border-radius: 999px; color: var(--violet-dark); }
 .page-shell { width: min(1180px, calc(100% - 48px)); margin: 24px auto 80px; }
