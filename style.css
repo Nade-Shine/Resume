@@ -45,11 +45,11 @@ h1, h2, h3 { font-family: "Manrope", sans-serif; }
 .button-outline { border: 1px solid #ded5e5; background: rgba(255,255,255,.72); color: var(--violet-dark); }
 .button-outline:hover { border-color: var(--violet); background: var(--soft-violet); color: var(--violet-dark); }
 .hero-visual { justify-self: center; width: min(290px, 100%); }
-.portrait-frame { position: relative; padding: 12px; border-radius: 28% 28% 28px 28px; background: linear-gradient(145deg, #eee6f4, #f8f3ee); transform: rotate(2deg); }
-.portrait { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 20% 20% 20px 20px; }
+.portrait-frame { position: relative; padding: 12px; border-radius: 28px 28px 28px 28px; background: linear-gradient(145deg, #eee6f4, #f8f3ee); transform: rotate(2deg); }
+.portrait { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 20px 20px 20px 20px; }
 .visual-note { position: absolute; right: -40px; bottom: 24px; display: flex; align-items: center; gap: 10px; padding: 12px 15px; border: 1px solid #eee8f2; border-radius: 15px; background: rgba(255,255,255,.94); box-shadow: 0 10px 30px rgba(45,35,28,.09); color: #625d59; font-size: 11px; line-height: 1.4; }
 .note-mark { color: var(--terracotta); font-size: 26px; }
-.hero-meta { position: absolute; right: 7%; bottom: 25px; left: 7%; display: flex; flex-wrap: wrap; gap: 10px 24px; padding-top: 16px; border-top: 1px solid var(--line); color: #89817b; font-size: 18px; }
+.hero-meta { position: absolute; right: 7%; bottom: 25px; left: 7%; display: flex; flex-wrap: wrap; gap: 10px 24px; padding-top: 16px; border-top: 1px solid var(--line); color: #89817b; font-size: 14px; }
 .hero-meta a { color: var(--violet-dark); text-decoration: none; }
 .section-grid { display: grid; grid-template-columns: 190px 1fr; gap: 55px; padding: 66px 5.5%; border-bottom: 1px solid #e5ded6; }
 .section-label { padding-top: 8px; color: #8a817b; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
